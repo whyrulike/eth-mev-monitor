@@ -1,0 +1,36 @@
+# Beacon node (Consensus Layer) URL
+beacon_url: "http://localhost:5052"
+
+# Execution node URL (for balance queries and tx details)
+execution_url: "http://localhost:8545"
+
+# Target validator indices to monitor
+validator_indices:
+  - 12345
+  - 67890
+
+# SQLite database path
+db_path: "mev_monitor.db"
+
+# Relay URLs for MEV-Boost detection
+relays:
+  - name: "Flashbots"
+    url: "https://boost-relay.flashbots.net"
+  - name: "bloXroute Max Profit"
+    url: "https://bloxroute.max-profit.blxrbdn.com"
+  - name: "bloXroute Regulated"
+    url: "https://bloxroute.regulated.blxrbdn.com"
+  - name: "Ultrasound"
+    url: "https://relay.ultrasound.money"
+  - name: "Agnostic"
+    url: "https://agnostic-relay.net"
+  - name: "Aestus"
+    url: "https://mainnet.aestus.live"
+  - name: "Titan"
+    url: "https://titanrelay.xyz"
+
+# Logging level
+log_level: "INFO"
+
+# SSE reconnect delay in seconds
+reconnect_delay: 5
